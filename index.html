@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NKD — Trouvez une bonne ou un prestataire de confiance au Sénégal</title>
-  <meta name="description" content="NKD est l'application mobile (iPhone et Android) pour trouver une bonne, une nounou ou un prestataire de services à domicile au Sénégal. Ménage, garde d'enfants, lavage-repassage et plus." />
+  <meta name="description" content="Disponible sur l’App Store et Google Play, NKD est l’application mobile pour trouver une bonne, une nounou ou un prestataire de services à domicile au Sénégal. Ménage, garde d'enfants, lavage-repassage et plus." />
   <meta property="og:title" content="NKD — Trouvez une bonne ou un prestataire au Sénégal" />
-  <meta property="og:description" content="Téléchargez l'application mobile NKD et trouvez une bonne fiable près de chez vous. Rapide, simple, local." />
+  <meta property="og:description" content="NKD est disponible sur l’App Store et Google Play. Trouvez une bonne fiable près de chez vous au Sénégal." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nkd-website.vercel.app/" />
   <!-- Image d'aperçu de partage (WhatsApp, Facebook...) -->
@@ -386,20 +386,7 @@
     .store-btn-text .sub { font-size: 11px; color: var(--muted); }
     .store-btn-text .name { font-size: 17px; font-weight: 700; }
 
-    .soon-badge {
-      display: inline-block;
-      background: rgba(255,255,255,0.07);
-      border: 1px solid rgba(255,255,255,0.1);
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 600;
-      padding: 4px 12px;
-      border-radius: 100px;
-      margin-top: 24px;
-    }
-
-    /* WAITLIST */
-    .waitlist-perk-badge {
+    .availability-badge {
       display: inline-block;
       background: rgba(255,208,0,0.1);
       border: 1px solid rgba(255,208,0,0.35);
@@ -411,77 +398,6 @@
       border-radius: 100px;
       margin-bottom: 22px;
     }
-
-    .perks {
-      list-style: none;
-      max-width: 480px;
-      margin: 0 auto 36px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      text-align: left;
-    }
-    .perks li {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      font-size: 14px;
-      color: rgba(255,255,255,0.78);
-      line-height: 1.5;
-    }
-    .perks li::before {
-      content: '✓';
-      color: var(--green);
-      font-weight: 800;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-    .perks strong { color: var(--light); }
-
-    .waitlist-form {
-      display: flex;
-      gap: 12px;
-      max-width: 540px;
-      margin: 0 auto;
-      flex-wrap: wrap;
-    }
-    .waitlist-form input {
-      flex: 1;
-      min-width: 220px;
-      background: var(--dark4);
-      border: 1px solid rgba(255,255,255,0.14);
-      border-radius: 100px;
-      padding: 16px 24px;
-      color: var(--light);
-      font-size: 15px;
-      font-family: inherit;
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-    .waitlist-form input::placeholder { color: rgba(255,255,255,0.35); }
-    .waitlist-form input:focus {
-      outline: none;
-      border-color: var(--green);
-      box-shadow: 0 0 0 4px rgba(45,198,83,0.12);
-    }
-    .waitlist-form input.invalid {
-      border-color: #ff6b6b;
-      box-shadow: 0 0 0 4px rgba(255,107,107,0.12);
-    }
-    .waitlist-form button { border: none; cursor: pointer; white-space: nowrap; }
-    .waitlist-form button:disabled { opacity: 0.6; cursor: default; }
-
-    .waitlist-msg {
-      margin-top: 18px;
-      font-size: 14px;
-      font-weight: 600;
-      min-height: 20px;
-    }
-    .waitlist-msg.ok { color: var(--green); }
-    .waitlist-msg.err { color: #ff6b6b; }
-    .waitlist-note { color: rgba(255,255,255,0.35) !important; font-size: 13px !important; margin: 14px 0 0 !important; }
-
-    /* Store buttons appear only once links are configured */
-    #store-buttons { margin-top: 36px; padding-top: 32px; border-top: 1px solid rgba(255,255,255,0.07); }
 
     /* FOOTER */
     footer {
@@ -661,8 +577,6 @@
       .prestataire-section .ia-circle-wrapper { order: -1; }
 
       .download-section { padding: 56px 22px; }
-      .waitlist-form { flex-direction: column; }
-      .waitlist-form input, .waitlist-form button { width: 100%; }
       .store-buttons { flex-direction: column; }
       .store-btn { width: 100%; }
 
@@ -688,25 +602,25 @@
     <li><a href="#comment-ca-marche">Comment ça marche</a></li>
     <li><a href="#prestataires">Prestataires</a></li>
     <li><a href="support.html">Support</a></li>
-    <li><a href="#acces-anticipe" class="nav-cta">Accès anticipé</a></li>
+    <li><a href="#telecharger" class="nav-cta">Télécharger</a></li>
   </ul>
 </nav>
 
 <section class="hero">
-  <div class="hero-badge">Application mobile · Bêta ouverte au Sénégal</div>
+  <div class="hero-badge">Disponible sur iPhone et Android</div>
   <h1>Trouvez la bonne<br /><em>bonne</em><br />pour vous</h1>
-  <p class="hero-sub"><strong>L'application mobile</strong> pour trouver une <strong>bonne</strong>, une nounou ou un service de lavage-repassage près de chez vous. La bêta est ouverte — rejoignez-la et recevez <strong>10 points offerts</strong>.</p>
+  <p class="hero-sub"><strong>L'application mobile</strong> pour trouver une <strong>bonne</strong>, une nounou ou un service de lavage-repassage près de chez vous. Téléchargez NKD sur <strong>l’App Store ou Google Play</strong> et trouvez votre prestataire dès aujourd’hui.</p>
   <div class="hero-buttons">
-    <a href="#acces-anticipe" class="btn-primary">Rejoindre l'accès anticipé</a>
+    <a href="#telecharger" class="btn-primary">Télécharger l’application</a>
     <a href="#comment-ca-marche" class="btn-secondary">Comment ça marche →</a>
   </div>
-  <p class="hero-note">Gratuit — il suffit de votre email</p>
+  <p class="hero-note">Disponible dès maintenant sur l’App Store et Google Play</p>
 </section>
 
 <div class="stats">
   <div class="stat-item">
     <div class="stat-number">3</div>
-    <div class="stat-label">Catégories au lancement</div>
+    <div class="stat-label">Catégories disponibles</div>
   </div>
   <div class="stat-item">
     <div class="stat-number">1 pt</div>
@@ -845,34 +759,22 @@
   </div>
 </section>
 
-<section id="acces-anticipe" style="padding-top: 0;">
+<section id="telecharger" style="padding-top: 0;">
+  <span id="acces-anticipe" aria-hidden="true"></span>
   <div class="download-section">
-    <div class="waitlist-perk-badge">★ Bêta ouverte · Places limitées</div>
-    <h2>Testez l'application mobile NKD en avant-première</h2>
-    <p>La bêta de l'application mobile NKD est ouverte (iPhone et Android). Laissez votre email : on vous envoie le lien pour l'installer sur votre téléphone — et vous repartez avec un bonus.</p>
+    <div class="availability-badge">Disponible dès maintenant</div>
+    <h2>Téléchargez l'application NKD</h2>
+    <p>Retrouvez NKD sur l’App Store et Google Play. Installez l’application sur votre iPhone ou votre téléphone Android et trouvez un prestataire près de chez vous.</p>
 
-    <ul class="perks">
-      <li><strong>10 points offerts</strong> (au lieu de 5 au lancement officiel) — soit 10 contacts débloqués gratuitement</li>
-      <li><strong>Accès immédiat à la bêta</strong> sur TestFlight (iPhone) et Google Play (Android)</li>
-      <li><strong>On vous contacte par email</strong> avec votre lien d'installation, sans spam</li>
-    </ul>
-
-    <form class="waitlist-form" id="waitlist-form" novalidate>
-      <input type="email" id="waitlist-email" name="email" placeholder="votre@email.com" autocomplete="email" required />
-      <button type="submit" class="btn-primary" id="waitlist-submit">Je veux tester l'application</button>
-    </form>
-    <p class="waitlist-msg" id="waitlist-msg" role="status" aria-live="polite"></p>
-    <p class="waitlist-note">Gratuit. Aucun engagement. On ne partage jamais votre email.</p>
-
-    <div class="store-buttons" id="store-buttons" hidden>
-      <a href="#" class="store-btn" data-store="ios" target="_blank" rel="noopener">
+    <div class="store-buttons" id="store-buttons">
+      <a href="https://apps.apple.com/app/id6762533591" class="store-btn" data-store="ios" target="_blank" rel="noopener">
         <span class="store-logo"><svg viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg></span>
         <div class="store-btn-text">
           <div class="sub">Télécharger sur</div>
           <div class="name">App Store</div>
         </div>
       </a>
-      <a href="#" class="store-btn" data-store="android" target="_blank" rel="noopener">
+      <a href="https://play.google.com/store/apps/details?id=com.abdoulahaddiouck.nkdmobile" class="store-btn" data-store="android" target="_blank" rel="noopener">
         <span class="store-logo"><svg viewBox="0 0 512 512" fill="currentColor"><path d="M325.3 234.3 104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l220.7-221.3 60.1 60.1L104.6 499z"/></svg></span>
         <div class="store-btn-text">
           <div class="sub">Disponible sur</div>
@@ -895,7 +797,7 @@
         <ul>
           <li><a href="#comment-ca-marche">Comment ça marche</a></li>
           <li><a href="#prestataires">Pour les prestataires</a></li>
-          <li><a href="#acces-anticipe">Accès anticipé</a></li>
+          <li><a href="#telecharger">Télécharger</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -922,21 +824,6 @@
 
 <script>
 (function () {
-  /* =========================================================
-   *  CONFIG — à remplir une fois l'app déployée.
-   *  Tant qu'un lien est vide, son bouton reste masqué.
-   * ========================================================= */
-  var CONFIG = {
-    // Lien iOS (TestFlight pour la bêta, puis App Store au lancement)
-    APP_STORE_URL: '',
-    // Lien Android (piste de test Google Play, puis fiche Play Store)
-    PLAY_STORE_URL: '',
-    // Endpoint qui reçoit les emails. Le plus simple : créer un formulaire
-    // sur https://formspree.io et coller l'URL "https://formspree.io/f/xxxxxx" ici.
-    // Laissé vide => l'email est gardé en local (localStorage) pour ne rien perdre en dev.
-    FORM_ENDPOINT: 'https://formspree.io/f/meeddlnj'
-  };
-
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Nav shrink on scroll
@@ -982,84 +869,6 @@
     // Réinitialiser si on repasse en desktop
     window.addEventListener('resize', function () {
       if (window.innerWidth > 768) setOpen(false);
-    });
-  })();
-
-  // Active les boutons stores dès que les liens sont renseignés
-  (function setupStores() {
-    var wrap = document.getElementById('store-buttons');
-    if (!wrap) return;
-    var map = { ios: CONFIG.APP_STORE_URL, android: CONFIG.PLAY_STORE_URL };
-    var anyVisible = false;
-    wrap.querySelectorAll('.store-btn').forEach(function (btn) {
-      var url = map[btn.getAttribute('data-store')];
-      if (url) { btn.href = url; btn.style.display = ''; anyVisible = true; }
-      else { btn.style.display = 'none'; }
-    });
-    if (anyVisible) wrap.hidden = false;
-  })();
-
-  // Formulaire d'accès anticipé
-  (function setupWaitlist() {
-    var form = document.getElementById('waitlist-form');
-    if (!form) return;
-    var input = document.getElementById('waitlist-email');
-    var btn = document.getElementById('waitlist-submit');
-    var msg = document.getElementById('waitlist-msg');
-    var btnLabel = btn.textContent;
-    var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    function setMsg(text, type) {
-      msg.textContent = text;
-      msg.className = 'waitlist-msg' + (type ? ' ' + type : '');
-    }
-
-    function succeed(email) {
-      form.reset();
-      input.classList.remove('invalid');
-      setMsg('C\'est noté ! On vous contacte très vite par email pour vous envoyer le lien de l\'app.', 'ok');
-      btn.disabled = false;
-      btn.textContent = btnLabel;
-      try {
-        var list = JSON.parse(localStorage.getItem('nkd_waitlist') || '[]');
-        if (list.indexOf(email) === -1) { list.push(email); localStorage.setItem('nkd_waitlist', JSON.stringify(list)); }
-      } catch (e) {}
-    }
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var email = (input.value || '').trim();
-      if (!emailRe.test(email)) {
-        input.classList.add('invalid');
-        input.focus();
-        setMsg('Entrez une adresse email valide.', 'err');
-        return;
-      }
-      input.classList.remove('invalid');
-      btn.disabled = true;
-      btn.textContent = 'Envoi…';
-      setMsg('', '');
-
-      if (!CONFIG.FORM_ENDPOINT) {
-        // Pas d'endpoint configuré : on garde l'email en local pour ne rien perdre.
-        succeed(email);
-        return;
-      }
-
-      fetch(CONFIG.FORM_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ email: email, source: 'site-mvp', date: new Date().toISOString() })
-      })
-        .then(function (res) {
-          if (!res.ok) throw new Error('bad response');
-          succeed(email);
-        })
-        .catch(function () {
-          btn.disabled = false;
-          btn.textContent = btnLabel;
-          setMsg('Oups, une erreur est survenue. Réessayez ou écrivez-nous à lahatdiouck@gmail.com', 'err');
-        });
     });
   })();
 
