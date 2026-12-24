@@ -1,182 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité — NKD</title>
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" href="favicon-32.png" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --green: #2DC653;
-      --yellow: #FFD000;
-      --red: #E31B23;
-      --dark: #000000;
-      --dark3: #141414;
-      --muted: #888;
-      --light: #ffffff;
-    }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--dark);
-      color: var(--light);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: var(--green); }
-
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 18px 32px;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-    }
-
-    .nav-logo { font-size: 22px; font-weight: 900; color: var(--green); text-decoration: none; }
-    .nav-logo .l-n { color: var(--green); }
-    .nav-logo .l-k { color: var(--yellow); }
-    .nav-logo .l-d { color: var(--red); }
-    .nav-back { font-size: 14px; color: var(--muted); text-decoration: none; }
-    .nav-back:hover { color: var(--light); }
-
-    main { max-width: 760px; margin: 0 auto; padding: 60px 24px 100px; }
-
-    .doc-header { margin-bottom: 56px; }
-    .doc-header h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 900; letter-spacing: -1px; margin-bottom: 12px; }
-    .doc-header .meta { font-size: 14px; color: var(--muted); }
-
-    h2 {
-      font-size: 20px;
-      font-weight: 700;
-      margin: 48px 0 14px;
-      padding-top: 48px;
-      border-top: 1px solid rgba(255,255,255,0.07);
-    }
-
-    h2:first-of-type { border-top: none; padding-top: 0; }
-
-    p { font-size: 15px; color: rgba(255,255,255,0.75); margin-bottom: 14px; }
-
-    ul {
-      margin: 12px 0 14px 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    ul li { font-size: 15px; color: rgba(255,255,255,0.75); }
-
-    strong { color: var(--light); }
-
-    footer {
-      border-top: 1px solid rgba(255,255,255,0.07);
-      padding: 32px;
-      text-align: center;
-      font-size: 13px;
-      color: rgba(255,255,255,0.3);
-    }
-
-    footer a { color: var(--muted); margin: 0 12px; text-decoration: none; }
-    footer a:hover { color: var(--light); }
-  </style>
-  <link rel="stylesheet" href="assets/pages.css" />
+  <meta name="description" content="Comment NKD utilise vos données pour les profils, la carte, la mise en relation, les paiements Wave et les demandes de remboursement.">
+  <meta name="theme-color" content="#fcfbf7">
+  <link rel="canonical" href="https://nkd-website.vercel.app/politique-confidentialite">
+  <link rel="icon" type="image/png" href="favicon-32.png?v=3">
+  <link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="assets/favicon-dark.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+  <meta property="og:title" content="Politique de confidentialité — NKD">
+  <meta property="og:description" content="Comment NKD utilise vos données pour les profils, la carte, la mise en relation, les paiements Wave et les demandes de remboursement.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_SN">
+  <meta property="og:url" content="https://nkd-website.vercel.app/politique-confidentialite">
+  <meta property="og:image" content="https://nkd-website.vercel.app/og-image.jpg?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NKD, services à domicile au Sénégal">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=3">
+  <link rel="stylesheet" href="assets/pages.css?v=3">
+  <script defer src="assets/site.js?v=3"></script>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <a class="brand" href="./" aria-label="NKD, accueil"><img src="favicon-256.png" width="51" height="51" alt="">NKD</a>
+  <nav aria-label="Navigation principale"><a href="./#services">Services</a><a href="./#comment-ca-marche">Comment ça marche</a><a href="./#prestataires">Prestataires</a><a href="support.html">Aide</a></nav>
+  <a class="pill download" href="./#telecharger">Télécharger <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></a>
+  <details class="menu"><summary aria-label="Menu"><i></i><i></i></summary><nav aria-label="Navigation mobile"><a href="./#services">Services</a><a href="./#comment-ca-marche">Comment ça marche</a><a href="./#prestataires">Prestataires</a><a href="support.html">Aide</a></nav></details>
+</header>
+<main id="contenu" class="document">
+<a href="./" class="back">← Accueil</a>
+<h1>Politique de <em>confidentialité</em></h1><p class="date">Mise à jour du 24 décembre 2026</p>
 
-<nav>
-  <a href="index.html" class="nav-logo"><span class="l-n">N</span><span class="l-k">K</span><span class="l-d">D</span></a>
-  <a href="index.html" class="nav-back">← Retour à l'accueil</a>
-</nav>
-
-<main>
-  <div class="doc-header">
-    <h1>Politique de confidentialité</h1>
-    <p class="meta">Dernière mise à jour : 29 mai 2026</p>
-  </div>
-
-  <h2>1. Qui sommes-nous ?</h2>
-  <p>NKD est une application mobile de mise en relation entre clients et prestataires de services à domicile au Sénégal. Le responsable du traitement des données est NKD, joignable à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>.</p>
-
-  <h2>2. Données collectées</h2>
-  <p>Nous collectons uniquement les données nécessaires au fonctionnement du service :</p>
-  <ul>
-    <li><strong>Numéro de téléphone</strong> — utilisé pour l'authentification par SMS et l'identification du compte.</li>
-    <li><strong>Nom (optionnel)</strong> — pour personnaliser votre profil.</li>
-    <li><strong>Profil prestataire</strong> — titre, bio, compétences, zone de service, tarifs, photo, expérience (uniquement pour les prestataires).</li>
-    <li><strong>Contacts débloqués</strong> — historique des mises en relation effectuées.</li>
-    <li><strong>Avis laissés</strong> — notes et commentaires sur les prestataires.</li>
-    <li><strong>Données d'utilisation</strong> — erreurs techniques et logs (via Sentry) pour améliorer l'application.</li>
-  </ul>
-
-  <h2>3. Utilisation des données</h2>
-  <p>Vos données sont utilisées exclusivement pour :</p>
-  <ul>
-    <li>Vous authentifier et sécuriser votre compte.</li>
-    <li>Afficher votre profil (prestataire) aux clients qui cherchent vos services.</li>
-    <li>Gérer votre solde de points et l'historique de vos contacts débloqués.</li>
-    <li>Améliorer la stabilité et les performances de l'application.</li>
-  </ul>
-  <p>Nous ne vendons, ne louons et ne partageons jamais vos données personnelles avec des tiers à des fins commerciales.</p>
-
-  <h2>4. Partage des données</h2>
-  <p>Vos données sont partagées de manière limitée avec :</p>
-  <ul>
-    <li><strong>Prestataires :</strong> votre nom peut apparaître dans les avis que vous laissez.</li>
-    <li><strong>Clients :</strong> votre numéro de téléphone est révélé uniquement aux clients qui ont utilisé un point pour le débloquer.</li>
-    <li><strong>Sentry :</strong> service de monitoring technique qui reçoit des logs d'erreurs anonymisés.</li>
-    <li><strong>Google Cloud :</strong> notre infrastructure d'hébergement (backend déployé sur Google Cloud Run).</li>
-  </ul>
-
-  <h2>5. Conservation des données</h2>
-  <p>Vos données sont conservées tant que votre compte est actif. En cas de suppression de compte, nous supprimons toutes vos données personnelles dans un délai de <strong>30 jours</strong>. Certaines données peuvent être conservées plus longtemps si la loi l'exige.</p>
-
-  <h2>6. Sécurité</h2>
-  <p>Nous mettons en œuvre des mesures techniques pour protéger vos données :</p>
-  <ul>
-    <li>Tokens d'authentification stockés de manière sécurisée sur votre appareil (Secure Store).</li>
-    <li>Toutes les communications entre l'application et nos serveurs sont chiffrées via HTTPS.</li>
-    <li>Les mots de passe n'existent pas — l'authentification se fait uniquement par SMS.</li>
-    <li>Votre numéro de téléphone n'est jamais affiché publiquement sans votre consentement.</li>
-  </ul>
-
-  <h2>7. Vos droits</h2>
-  <p>Conformément à la réglementation applicable, vous disposez des droits suivants :</p>
-  <ul>
-    <li><strong>Accès :</strong> obtenir une copie des données que nous détenons sur vous.</li>
-    <li><strong>Rectification :</strong> corriger des informations inexactes via l'application ou par email.</li>
-    <li><strong>Suppression :</strong> demander la suppression de votre compte et de vos données.</li>
-    <li><strong>Opposition :</strong> vous opposer à certains traitements de vos données.</li>
-  </ul>
-  <p>Pour exercer ces droits, contactez-nous à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>.</p>
-
-  <h2>8. Données des mineurs</h2>
-  <p>NKD est destiné aux personnes âgées de 18 ans et plus. Nous ne collectons pas sciemment de données concernant des mineurs. Si vous pensez qu'un mineur a créé un compte, contactez-nous immédiatement.</p>
-
-  <h2>9. Modifications de cette politique</h2>
-  <p>Nous pouvons mettre à jour cette politique de confidentialité. En cas de modification substantielle, nous vous en informerons via l'application. La date de dernière mise à jour est toujours indiquée en haut de ce document.</p>
-
-  <h2>10. Contact</h2>
-  <p>Pour toute question relative à la confidentialité de vos données, contactez-nous à : <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>.</p>
+<p>NKD met en relation des clients et des prestataires de services à domicile au Sénégal. NKD est responsable du traitement des données utilisées pour ce service. Vous pouvez nous joindre à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>.</p>
+<h2>Compte et connexion</h2>
+<p>Votre numéro de téléphone et votre rôle permettent de créer et de retrouver votre compte. Nous utilisons un code par SMS pour vérifier votre numéro, puis des jetons de session pour vous garder connecté. Votre nom peut apparaître sur votre profil et avec les avis que vous publiez.</p>
+<h2>Profil et inscription guidée</h2>
+<p>Si vous proposez vos services, nous utilisons vos réponses pour préparer votre fiche. Celle-ci peut inclure votre nom, votre métier, votre expérience, votre photo, votre présentation, vos compétences, votre disponibilité, votre tarif mensuel, les nuits sur place, les tâches exclues et votre zone d’intervention.</p>
+<p>Les instructions audio peuvent être écoutées sans enregistrer votre voix. Si vous choisissez une réponse vocale, l’enregistrement est transmis pour transcription. Les réponses utiles peuvent être traitées par une IA pour préparer le texte du profil. Vérifiez ce texte et corrigez-le si nécessaire. Vous pouvez ignorer les questions sur les nuits et les tâches exclues, ainsi que la photo et la localisation.</p>
+<h2>Carte et localisation</h2>
+<p>Avec votre autorisation, NKD utilise votre position pour rechercher des prestataires à proximité ou situer votre activité sur la carte. Si vous êtes prestataire, les coordonnées géographiques que vous partagez sont enregistrées avec votre profil et peuvent être consultées par les clients. Évitez de partager un emplacement privé que vous ne souhaitez pas rendre visible.</p>
+<p>Vous pouvez retirer cette permission dans les réglages du téléphone. Cela empêche les prochains relevés. Pour retirer une position déjà enregistrée, contactez-nous.</p>
+<h2>Visibilité et accès au numéro</h2>
+<p>Les informations des prestataires peuvent apparaître dans les catégories, les résultats, sur la carte et dans les profils. NKD enregistre les avis et les consultations de fiches. Le numéro du prestataire est masqué avant déblocage. Un client qui dispose déjà de l’accès peut consulter, copier ou appeler le numéro. Nous conservons le lien entre les deux comptes pour permettre cet accès sans nouveau paiement.</p>
+<h2>Paiements Wave</h2>
+<p>Pour encaisser les frais de mise en relation de <strong>1 000 F CFA par contact</strong>, NKD transmet au service de paiement le numéro du client, le montant et les références nécessaires à la transaction et au retour vers l’application. Le client valide dans Wave. NKD ne demande pas le code secret Wave.</p>
+<p>NKD enregistre les comptes concernés, le montant, la référence, le lien de paiement, la date et l’état de la transaction pour vérifier le paiement, afficher l’historique, éviter les doublons et traiter les réclamations. Le prix de la prestation est réglé directement au prestataire.</p>
+<h2 id="remboursement">E-mails et demandes de remboursement</h2>
+<p>Quand vous écrivez à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>, nous utilisons votre adresse e-mail, le numéro à rappeler, la référence du paiement, sa date, son montant et le motif communiqué pour examiner votre demande. L’équipe vous rappelle pour vérifier la situation et la transaction. Si la demande est justifiée, NKD vous rembourse les frais de mise en relation concernés.</p>
+<p>Nous utilisons ces échanges pour suivre votre dossier et éviter un double remboursement. N’envoyez aucun code secret. <a href="support.html#remboursement">Voir la procédure de remboursement</a>.</p>
+<h2>Services techniques</h2>
+<p>Les prestataires techniques suivants peuvent recevoir les données nécessaires à leur intervention, selon les fonctions utilisées.</p>
+<ul>
+<li><strong>Orange</strong> pour l’envoi des SMS de connexion.</li>
+<li><strong>Google Cloud</strong> pour l’hébergement et la transcription vocale, et les services cartographiques du téléphone pour la carte et la localisation.</li>
+<li><strong>Cloudinary</strong> pour les photos et la diffusion des consignes audio.</li>
+<li><strong>Anthropic (Claude)</strong> pour interpréter les réponses et rédiger une proposition de présentation.</li>
+<li><strong>UnitechPay et Wave</strong> pour le paiement et sa confirmation.</li>
+<li><strong>Vercel</strong> pour le site, <strong>Gmail</strong> pour le support et, lorsque le diagnostic est activé, <strong>Sentry</strong> pour les erreurs techniques.</li>
+</ul>
+<p>Certains traitements ont lieu hors du Sénégal, notamment aux États-Unis. NKD ne vend ni ne loue vos données personnelles.</p>
+<h2 id="conservation">Conservation et suppression</h2>
+<p>Les données du compte, le profil, les contacts et les avis sont conservés pendant la vie du compte. Dans l’application, ouvrez <strong>Profil → Supprimer mon compte</strong> et confirmez. Si vous n’avez plus accès à votre compte, écrivez à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a> en indiquant le numéro associé et votre rôle. Nous vérifierons votre identité avant de traiter la demande.</p>
+<p>La suppression retire le compte, ses sessions, ses contacts et les avis associés de la base active. Les écritures de paiement peuvent subsister sans lien direct avec le compte supprimé pour le suivi des transactions, des litiges et des obligations de conservation. Les échanges de support sont utilisés pour le traitement et le suivi des demandes. Pour une photo hébergée ou un e-mail à effacer, contactez-nous.</p>
+<p>La suppression du compte ne peut pas effacer un numéro déjà copié par un autre utilisateur ni les opérations enregistrées chez Wave.</p>
+<h2>Sécurité et droits</h2>
+<p>Les échanges avec le serveur NKD passent par HTTPS. Les jetons de connexion sont conservés dans le stockage sécurisé de l’appareil. Ne partagez jamais un code de connexion.</p>
+<p>Vous pouvez demander l’accès à vos données, leur rectification ou leur suppression, ou vous opposer à certains traitements, en écrivant à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>. Nous pouvons demander les éléments nécessaires pour vérifier que vous êtes titulaire du compte.</p>
+<h2>Mineurs et mises à jour</h2>
+<p>NKD s’adresse aux personnes de 18 ans et plus. Si vous pensez qu’un mineur utilise un compte, prévenez-nous. Évitez toute donnée identifiant un enfant dans les profils ou les avis.</p>
+<p>Nous actualisons cette page en cas de changement et vous informons dans l’application en cas de modification importante.</p>
 </main>
-
 <footer>
-  <div>
-    <a href="index.html">Accueil</a>
-    <a href="support.html">Support</a>
-    <a href="conditions-utilisation.html">CGU</a>
+  <div><a class="brand" href="./" aria-label="NKD, accueil"><img src="favicon-256.png" width="51" height="51" alt="">NKD</a><span>© 2026 NKD · Sénégal</span></div>
+  <nav aria-label="Pied de page">
+    <a href="support.html">Aide</a><a href="support.html#remboursement">Remboursement</a>
+    <a href="politique-confidentialite.html">Confidentialité</a><a href="conditions-utilisation.html">Conditions d’utilisation</a>
     <a href="mailto:lahatdiouck@gmail.com">Contact</a>
-  </div>
-  <div style="margin-top: 16px;">© 2026 NKD. Tous droits réservés.</div>
+  </nav>
 </footer>
-
 </body>
 </html>

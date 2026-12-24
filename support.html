@@ -1,356 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support — NKD</title>
-  <meta name="description" content="Aide et support pour l'application mobile NKD. Trouvez des réponses à vos questions ou contactez notre équipe." />
-  <link rel="icon" href="favicon.ico" sizes="any" />
-  <link rel="icon" type="image/png" href="favicon-32.png" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --green: #2DC653;
-      --yellow: #FFD000;
-      --red: #E31B23;
-      --dark: #000000;
-      --dark3: #141414;
-      --dark4: #1a1a1a;
-      --muted: #888;
-      --light: #ffffff;
-      --radius: 16px;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      background: var(--dark);
-      color: var(--light);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 18px 32px;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-    }
-
-    .nav-logo { font-size: 22px; font-weight: 900; color: var(--green); }
-    .nav-logo .l-n { color: var(--green); }
-    .nav-logo .l-k { color: var(--yellow); }
-    .nav-logo .l-d { color: var(--red); }
-    .nav-back { font-size: 14px; color: var(--muted); transition: color 0.2s; }
-    .nav-back:hover { color: var(--light); }
-
-    .page-header {
-      text-align: center;
-      padding: 80px 24px 60px;
-      max-width: 700px;
-      margin: 0 auto;
-    }
-
-    .page-header h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 900; letter-spacing: -1.5px; margin-bottom: 16px; }
-    .page-header p { font-size: 17px; color: var(--muted); }
-
-    main { max-width: 800px; margin: 0 auto; padding: 0 24px 80px; }
-
-    /* CONTACT BOX */
-    .contact-box {
-      background: var(--dark3);
-      border: 1px solid rgba(45,198,83,0.2);
-      border-radius: 20px;
-      padding: 40px;
-      text-align: center;
-      margin-bottom: 56px;
-    }
-
-    .contact-box h2 { font-size: 22px; font-weight: 800; margin-bottom: 10px; }
-    .contact-box p { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
-
-    .contact-email {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--green);
-      color: #000;
-      font-weight: 700;
-      font-size: 15px;
-      padding: 14px 28px;
-      border-radius: 100px;
-      transition: opacity 0.2s;
-    }
-
-    .contact-email:hover { opacity: 0.85; }
-
-    .response-time {
-      margin-top: 16px;
-      font-size: 13px;
-      color: rgba(255,255,255,0.3);
-    }
-
-    /* FAQ */
-    .faq-section h2 {
-      font-size: 26px;
-      font-weight: 800;
-      letter-spacing: -0.5px;
-      margin-bottom: 28px;
-    }
-
-    .faq-group { margin-bottom: 48px; }
-
-    .faq-group-title {
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--green);
-      margin-bottom: 16px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid rgba(45,198,83,0.2);
-    }
-
-    details {
-      border-bottom: 1px solid rgba(255,255,255,0.07);
-    }
-
-    summary {
-      padding: 20px 0;
-      font-size: 16px;
-      font-weight: 600;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      list-style: none;
-      user-select: none;
-    }
-
-    summary::-webkit-details-marker { display: none; }
-
-    summary::after {
-      content: '+';
-      font-size: 22px;
-      font-weight: 300;
-      color: var(--muted);
-      flex-shrink: 0;
-      transition: transform 0.2s;
-    }
-
-    details[open] summary::after {
-      transform: rotate(45deg);
-    }
-
-    details[open] summary { color: var(--green); }
-
-    .faq-answer {
-      padding: 0 0 20px;
-      font-size: 14px;
-      color: var(--muted);
-      line-height: 1.75;
-    }
-
-    .faq-answer strong { color: var(--light); }
-
-    .faq-answer a { color: var(--green); text-decoration: underline; }
-
-    footer {
-      border-top: 1px solid rgba(255,255,255,0.07);
-      padding: 32px;
-      text-align: center;
-      font-size: 13px;
-      color: rgba(255,255,255,0.3);
-    }
-
-    footer a { color: var(--muted); margin: 0 12px; }
-    footer a:hover { color: var(--light); }
-  </style>
-  <link rel="stylesheet" href="assets/pages.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aide et remboursements — NKD</title>
+  <meta name="description" content="Contactez NKD pour un problème de paiement Wave, une demande de remboursement ou une question sur votre compte.">
+  <meta name="theme-color" content="#fcfbf7">
+  <link rel="canonical" href="https://nkd-website.vercel.app/support">
+  <link rel="icon" type="image/png" href="favicon-32.png?v=3">
+  <link rel="icon" type="image/png" media="(prefers-color-scheme: dark)" href="assets/favicon-dark.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3">
+  <meta property="og:title" content="Aide et remboursements — NKD">
+  <meta property="og:description" content="Contactez NKD pour un problème de paiement Wave, une demande de remboursement ou une question sur votre compte.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_SN">
+  <meta property="og:url" content="https://nkd-website.vercel.app/support">
+  <meta property="og:image" content="https://nkd-website.vercel.app/og-image.jpg?v=3">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NKD, services à domicile au Sénégal">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="assets/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=3">
+  <link rel="stylesheet" href="assets/pages.css?v=3">
+  <script defer src="assets/site.js?v=3"></script>
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header>
+  <a class="brand" href="./" aria-label="NKD, accueil"><img src="favicon-256.png" width="51" height="51" alt="">NKD</a>
+  <nav aria-label="Navigation principale"><a href="./#services">Services</a><a href="./#comment-ca-marche">Comment ça marche</a><a href="./#prestataires">Prestataires</a><a href="support.html">Aide</a></nav>
+  <a class="pill download" href="./#telecharger">Télécharger <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></a>
+  <details class="menu"><summary aria-label="Menu"><i></i><i></i></summary><nav aria-label="Navigation mobile"><a href="./#services">Services</a><a href="./#comment-ca-marche">Comment ça marche</a><a href="./#prestataires">Prestataires</a><a href="support.html">Aide</a></nav></details>
+</header>
+<main id="contenu" class="document">
 
-<nav>
-  <a href="index.html" class="nav-logo"><span class="l-n">N</span><span class="l-k">K</span><span class="l-d">D</span></a>
-  <a href="index.html" class="nav-back">← Retour à l'accueil</a>
-</nav>
-
-<div class="page-header">
-  <h1>Support &amp; Aide</h1>
-  <p>Trouvez des réponses à vos questions. Si vous ne trouvez pas, notre équipe est là pour vous.</p>
-</div>
-
-<main>
-
-  <!-- CONTACT -->
-  <div class="contact-box">
-    <h2>Contacter l'équipe NKD</h2>
-    <p>Pour toute question non couverte ici, écrivez-nous directement.</p>
-    <a href="mailto:lahatdiouck@gmail.com" class="contact-email">lahatdiouck@gmail.com</a>
-    <p class="response-time">Réponse sous 24–48h (jours ouvrés)</p>
-  </div>
-
-  <!-- FAQ -->
-  <div class="faq-section">
-    <h2>Questions fréquentes</h2>
-
-    <div class="faq-group">
-      <div class="faq-group-title">Compte &amp; Inscription</div>
-
-      <details>
-        <summary>Comment créer un compte ?</summary>
-        <div class="faq-answer">
-          Téléchargez l'application NKD, saisissez votre numéro de téléphone sénégalais (+221) et entrez le code reçu par SMS. C'est tout — pas de mot de passe, pas d'email requis.
-        </div>
-      </details>
-
-      <details>
-        <summary>Quelle est la différence entre CLIENT et PRESTATAIRE ?</summary>
-        <div class="faq-answer">
-          <strong>Client :</strong> vous cherchez un prestataire de service. L’application est gratuite. Tous les clients disposent de 100 points pour débloquer des contacts.<br /><br />
-          <strong>Prestataire :</strong> vous proposez vos services. Vous créez votre profil via un onboarding guidé par IA (questions en wolof ou français), et vous apparaissez dans les résultats de recherche.
-        </div>
-      </details>
-
-      <details>
-        <summary>Je n'ai pas reçu mon code SMS. Que faire ?</summary>
-        <div class="faq-answer">
-          Vérifiez que le numéro saisi est correct (format +221XXXXXXXXX). Attendez 1 à 2 minutes. Si le problème persiste, contactez-nous à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>.
-        </div>
-      </details>
-
-      <details>
-        <summary>Puis-je avoir un compte CLIENT et PRESTATAIRE avec le même numéro ?</summary>
-        <div class="faq-answer">
-          Non. Un numéro de téléphone est associé à un seul rôle. Si vous souhaitez changer de rôle, contactez notre support.
-        </div>
-      </details>
-    </div>
-
-    <div class="faq-group">
-      <div class="faq-group-title">Points &amp; Déblocage de contact</div>
-
-      <details>
-        <summary>Comment fonctionnent les points ?</summary>
-        <div class="faq-answer">
-          Les points permettent de débloquer le numéro de téléphone d'un prestataire. <strong>1 point = 1 contact débloqué.</strong> L’application est gratuite et tous les clients disposent de 100 points.
-        </div>
-      </details>
-
-      <details>
-        <summary>L’application est-elle gratuite ?</summary>
-        <div class="faq-answer">
-          Oui, l’application NKD est gratuite et tous les clients disposent de 100 points. Le prix des prestations est convenu et réglé directement avec le prestataire.
-        </div>
-      </details>
-
-      <details>
-        <summary>Si je débloque un contact par erreur, puis-je être remboursé ?</summary>
-        <div class="faq-answer">
-          Le déblocage est définitif mais vous conservez l'accès au numéro pour toujours. Si vous pensez qu'il s'agit d'une erreur technique, contactez-nous à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>.
-        </div>
-      </details>
-
-      <details>
-        <summary>Un prestataire que j'ai débloqué a changé de numéro. Que faire ?</summary>
-        <div class="faq-answer">
-          Signalez-le nous à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a> avec le nom du prestataire. Nous vérifierons et mettrons à jour l'information.
-        </div>
-      </details>
-    </div>
-
-    <div class="faq-group">
-      <div class="faq-group-title">Pour les prestataires</div>
-
-      <details>
-        <summary>Comment créer mon profil de prestataire ?</summary>
-        <div class="faq-answer">
-          Lors de votre première connexion, vous serez guidé par notre IA à travers 5 questions simples (nom, métier, zone, expérience, compétences). Vous pouvez répondre en wolof ou en français. L'IA génère votre profil automatiquement.
-        </div>
-      </details>
-
-      <details>
-        <summary>Mon métier n'est pas reconnu par l'IA. Que faire ?</summary>
-        <div class="faq-answer">
-          Certains métiers ne sont pas encore supportés dans cette première phase. Contactez-nous à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a> pour nous l'indiquer — nous ajouterons votre catégorie prochainement.
-        </div>
-      </details>
-
-      <details>
-        <summary>Comment modifier mon profil après l'onboarding ?</summary>
-        <div class="faq-answer">
-          Rendez-vous dans l'onglet <strong>Profil</strong> de l'application. Vous pouvez modifier votre photo, titre, bio, compétences, zone de service et tarifs à tout moment.
-        </div>
-      </details>
-
-      <details>
-        <summary>Pourquoi je n'apparais pas dans les recherches ?</summary>
-        <div class="faq-answer">
-          Votre profil n'est visible qu'après avoir complété l'onboarding IA. Assurez-vous d'avoir répondu à toutes les questions. Si le problème persiste, contactez notre support.
-        </div>
-      </details>
-
-      <details>
-        <summary>NKD prend-il une commission sur mes revenus ?</summary>
-        <div class="faq-answer">
-          Non. NKD ne prend aucune commission. Vous êtes mis en contact avec le client, et vous négociez et encaissez directement. L'application ne gère aucun paiement.
-        </div>
-      </details>
-    </div>
-
-    <div class="faq-group">
-      <div class="faq-group-title">Technique &amp; Sécurité</div>
-
-      <details>
-        <summary>L'application est-elle disponible sur Android et iOS ?</summary>
-        <div class="faq-answer">
-          Oui. NKD est disponible dès maintenant sur l’App Store (iPhone) et Google Play (Android). <a href="index.html#telecharger">Télécharger l’application</a>.
-        </div>
-      </details>
-
-      <details>
-        <summary>Mes données personnelles sont-elles sécurisées ?</summary>
-        <div class="faq-answer">
-          Oui. Vos données sont stockées de manière sécurisée. Votre numéro de téléphone n'est jamais affiché publiquement. Consultez notre <a href="politique-confidentialite.html">politique de confidentialité</a> pour tous les détails.
-        </div>
-      </details>
-
-      <details>
-        <summary>Comment signaler un prestataire ou un comportement suspect ?</summary>
-        <div class="faq-answer">
-          Envoyez un email à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a> avec le nom du prestataire et une description du problème. Nous traiterons votre signalement sous 48h.
-        </div>
-      </details>
-
-      <details>
-        <summary>Comment supprimer mon compte ?</summary>
-        <div class="faq-answer">
-          Envoyez une demande de suppression à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a> depuis le numéro associé à votre compte. Nous supprimerons toutes vos données sous 30 jours.
-        </div>
-      </details>
-    </div>
-  </div>
-
+<a href="./" class="back">← Accueil</a><h1>Comment vous <em>aider ?</em></h1>
+<p>Écrivez à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a> pour une question, un signalement ou un problème avec votre compte.</p>
+<section id="remboursement" class="notice">
+<h2>Demander un remboursement</h2>
+<ol>
+  <li><strong>Envoyez un e-mail.</strong> Dans NKD, ouvrez <strong>Profil → Historique des paiements</strong>, puis « Demander un remboursement par e-mail ». Complétez le message avec le motif et le numéro où vous joindre, puis envoyez-le à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>.</li>
+  <li><strong>NKD vous rappelle.</strong> Nous vérifions avec vous le problème signalé et les détails de la transaction. Si le paiement n’apparaît pas dans NKD, indiquez la référence Wave, la date et le montant.</li>
+  <li><strong>Si la demande est justifiée, NKD vous rembourse</strong> les frais de mise en relation concernés. Le règlement de la prestation se fait directement avec le prestataire et reste distinct de ces frais.</li>
+</ol>
+<p>Ne communiquez jamais votre code secret Wave ni votre code de connexion par SMS, même lors de notre appel.</p>
+<a href="mailto:lahatdiouck@gmail.com?subject=NKD%20%E2%80%93%20Demande%20de%20remboursement&amp;body=Bonjour%2C%0D%0A%0D%0AJe%20souhaite%20demander%20le%20remboursement%20de%20mes%20frais%20de%20mise%20en%20relation%20NKD.%0D%0A%0D%0ANum%C3%A9ro%20%C3%A0%20rappeler%20(avec%20indicatif)%20%E2%80%94%20%0D%0APrestataire%20%E2%80%94%20%0D%0AR%C3%A9f%C3%A9rence%20NKD%20ou%20Wave%20%E2%80%94%20%0D%0ADate%20et%20montant%20%E2%80%94%20%0D%0AMotif%20%E2%80%94%20%0D%0A%0D%0AMerci%20de%20me%20rappeler%20pour%20v%C3%A9rifier%20ma%20demande." class="pill">Préparer mon e-mail <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a></section>
+<h2>Contacts et paiements</h2><details class="question"><summary>Que couvrent les 1 000 F CFA ?</summary><div>Les 1 000 F CFA donnent accès au numéro d’un prestataire. Vous payez une seule fois par contact, sans abonnement. Ce paiement ne confirme pas de réservation. Vous convenez des modalités et réglez la prestation directement avec la personne choisie.</div></details>
+<details class="question"><summary>Où retrouver un numéro déjà débloqué ?</summary><div>Dans NKD, ouvrez <strong>Profil → Contacts débloqués</strong>. Vous pouvez aussi rouvrir la fiche du prestataire pour appeler ou copier son numéro sans payer à nouveau, tant que la fiche existe.</div></details>
+<details class="question"><summary>Wave m’a débité mais le numéro reste masqué. Que faire ?</summary><div>Évitez de payer une deuxième fois. Vérifiez votre connexion, rouvrez la fiche et consultez <strong>Profil → Historique des paiements</strong>. Si le problème persiste, <a href="support.html#remboursement">contactez NKD avec votre référence Wave</a>.</div></details>
+<h2>Inscription et profil</h2>
+<details class="question"><summary>Comment créer mon compte ?</summary><div>Téléchargez <a href="./#telecharger">NKD</a>. Choisissez « Client » pour chercher une personne ou « Prestataire » pour proposer vos services. Indiquez votre numéro sénégalais (+221) et entrez le code envoyé par SMS.</div></details>
+<details class="question"><summary>Je ne reçois pas le SMS. Que faire ?</summary><div>Vérifiez les neuf chiffres après +221 et la couverture de votre réseau. Patientez avant de demander un autre code. Si le problème persiste, écrivez à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a> en indiquant votre opérateur et l’heure de la tentative.</div></details>
+<details class="question"><summary>Comment présenter mes services ?</summary><div>Répondez aux six questions sur votre nom, votre métier, votre expérience, les nuits sur place, votre tarif mensuel et les tâches exclues. Vous pouvez passer les questions sur les nuits et les tâches. La photo et la localisation sont facultatives. Depuis votre profil, modifiez votre présentation et indiquez quand vous êtes disponible.</div></details>
+<details class="question"><summary>Puis-je laisser un avis ?</summary><div>Vous pouvez publier une note et un commentaire sur la fiche d’un prestataire dont vous avez débloqué le numéro. Décrivez votre expérience personnelle, sans publier de coordonnées privées.</div></details>
+<details class="question"><summary>Comment signaler un problème avec un profil ?</summary><div>Indiquez le nom affiché et ce qui s’est passé à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a>. N’envoyez pas de documents d’identité ni d’informations privées sur les enfants.</div></details>
+<details class="question"><summary>Comment supprimer mon compte ?</summary><div>Dans l’application, ouvrez <strong>Profil → Supprimer mon compte</strong> et confirmez. Si vous n’avez plus accès à votre compte, écrivez à <a href="mailto:lahatdiouck@gmail.com">lahatdiouck@gmail.com</a> en indiquant le numéro associé et votre rôle. Nous vérifierons votre identité avant de traiter la demande. Consultez les <a href="politique-confidentialite.html#conservation">règles de conservation</a>.</div></details>
 </main>
-
 <footer>
-  <div>
-    <a href="index.html">Accueil</a>
-    <a href="politique-confidentialite.html">Confidentialité</a>
-    <a href="conditions-utilisation.html">CGU</a>
+  <div><a class="brand" href="./" aria-label="NKD, accueil"><img src="favicon-256.png" width="51" height="51" alt="">NKD</a><span>© 2026 NKD · Sénégal</span></div>
+  <nav aria-label="Pied de page">
+    <a href="support.html">Aide</a><a href="support.html#remboursement">Remboursement</a>
+    <a href="politique-confidentialite.html">Confidentialité</a><a href="conditions-utilisation.html">Conditions d’utilisation</a>
     <a href="mailto:lahatdiouck@gmail.com">Contact</a>
-  </div>
-  <div style="margin-top: 16px;">© 2026 NKD. Tous droits réservés.</div>
+  </nav>
 </footer>
-
 </body>
 </html>
