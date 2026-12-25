@@ -1,6 +1,40 @@
 @font-face{font-family:DM;src:url(dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
 @font-face{font-family:Instrument;src:url(instrument-italic.woff2) format("woff2");font-style:italic;font-display:swap}
-:root{--paper:#fcfbf7;--ink:#151d18;--green:#126345;--pale:#e8f1e9;--muted:#515b53;--line:#dddfd7;--gutter:clamp(22px,5vw,80px)}
+:root {
+  color-scheme: light dark;
+  --paper: #fff;
+  --ink: #101110;
+  --green: #126345;
+  --pale: #edf5ef;
+  --muted: #515b53;
+  --line: #dce1dd;
+  --focus: #a66200;
+  --preview: radial-gradient(ellipse at top left,#f7f5db,transparent 60%),#dbece1;
+  --screen: linear-gradient(#cce9df,#f4f6f3 50%);
+  --badge: #ffffff85;
+  --panel: #ffffffd6;
+  --price: #e3f7eb;
+  --price-border: #bddfc8;
+  --gutter: clamp(22px,5vw,80px);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #000;
+    --ink: #fff;
+    --green: #8de4b7;
+    --pale: #101d17;
+    --muted: #bdc5c0;
+    --line: #303633;
+    --focus: #ffbc14;
+    --preview: radial-gradient(ellipse at top left,#244537,transparent 70%),#101713;
+    --screen: linear-gradient(#123229,#000 55%);
+    --badge: #0006;
+    --panel: #1d1f1e;
+    --price: #183322;
+    --price-border: #376b4c;
+  }
+  .brand img,.end img{mix-blend-mode:screen}
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:30px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 DM,Arial,sans-serif;-webkit-font-smoothing:antialiased}
@@ -14,20 +48,20 @@ button,summary{cursor:pointer;color:inherit;border:0;font:inherit}
 summary{list-style:none}
 summary::-webkit-details-marker{display:none}
 svg,img{display:block}
-:focus-visible{outline:3px solid #ce8600;outline-offset:5px}
-.skip{position:fixed;top:-200px;left:16px;padding:14px 20px;background:white;z-index:50}
+:focus-visible{outline:3px solid var(--focus);outline-offset:5px}
+.skip{position:fixed;top:-200px;left:16px;padding:14px 20px;background:var(--paper);z-index:50}
 .skip:focus{top:16px}
 header,footer,.wrap{width:min(100% - var(--gutter)*2,1180px);margin-inline:auto}
 header,footer,nav,.brand,.pill,.stores,.store,.inline,.service a span{display:flex;align-items:center}
 header{background:var(--paper);height:94px;justify-content:space-between;position:relative;z-index:5}
 .brand{gap:6px;font-size:30px;line-height:1;font-weight:800;letter-spacing:-.06em;width:max-content}
-.brand img,.end>img{mix-blend-mode:multiply}
+@media (prefers-color-scheme: light){.brand img,.end img{mix-blend-mode:multiply}}
 .brand img{margin-left:-6px;border-radius:50%}
 nav{gap:clamp(20px,3vw,44px);font-size:15px;letter-spacing:-.015em;font-weight:530}
 nav a{padding-block:10px}
 nav a:hover{text-decoration:underline;text-underline-offset:6px}
 header>nav{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
-.pill,.store{justify-content:center;color:white;background:var(--ink);transition:transform .22s,background .22s}
+.pill,.store{justify-content:center;color:var(--paper);background:var(--ink);transition:transform .22s}
 .pill{display:inline-flex;gap:11px;padding:13px 22px;border-radius:50px;font-weight:570;font-size:15px;line-height:1.35}
 .pill:hover,.store:hover{transform:translateY(-3px);background:var(--green)}
 .menu{display:none}
@@ -56,13 +90,13 @@ em{font:italic 1.13em/.98 Instrument,Georgia,serif;color:var(--green);letter-spa
 .service dialog svg{transform:none}
 @media(hover:hover){
   .service>a:hover img{scale:1.05}
-  .service>a:hover b{background:white;color:var(--ink)}
+  .service>a:hover b{background:var(--paper);color:var(--ink)}
 }
 dialog{border:0;padding:0;border-radius:26px;color:var(--ink);width:min(440px,90vw);background:var(--paper);max-height:90dvh}
 dialog::backdrop{background:#10191090;backdrop-filter:blur(6px)}
 body:has(dialog[open]){overflow:hidden}
 dialog form{position:absolute;top:14px;right:14px}
-dialog button{background:#fff;width:42px;height:42px;font-size:26px;border-radius:50%;display:grid;place-content:center}
+dialog button{background:var(--paper);width:42px;height:42px;font-size:26px;border-radius:50%;display:grid;place-content:center}
 .service dialog img{height:210px}
 dialog>div{padding:26px}
 dialog h2{font-size:32px;margin-bottom:15px}
@@ -83,22 +117,22 @@ h3{font-size:22px;letter-spacing:-.035em;font-weight:630;line-height:1.3}
 .how li p{margin-top:6px;font-size:16px}
 .inline,.document .inline{display:inline-flex;gap:6px;color:var(--green);font-size:16px;font-weight:630;text-decoration:none}
 .inline:hover,.document .inline:hover{text-decoration:underline;text-underline-offset:4px}
-.preview{padding:48px 20px 25px;background:radial-gradient(ellipse at top left,#f7f5db,transparent 60%),#dbece1;border-radius:42px;text-align:center}
-.phone{margin:auto;border:7px solid #151c17;outline:2px solid #72746c;max-width:294px;border-radius:42px;padding:10px 14px 33px;background:linear-gradient(#cce9df,#f4f6f3 50%);font-size:14px;box-shadow:0 20px 45px -18px #08351f60}
+.preview{padding:48px 20px 25px;background:var(--preview);border-radius:42px;text-align:center}
+.phone{margin:auto;border:7px solid #151c17;outline:2px solid #72746c;max-width:294px;border-radius:42px;padding:10px 14px 33px;background:var(--screen);font-size:14px;box-shadow:0 20px 45px -18px #08351f60}
 .island{background:#101312;border-radius:30px;width:35%;height:20px;margin:auto}
-.available{margin:8px 0 2px auto;font-size:10px;font-weight:650;background:#ffffff85;border-radius:25px;padding:5px 10px;width:max-content}
+.available{margin:8px 0 2px auto;font-size:10px;font-weight:650;background:var(--badge);border-radius:25px;padding:5px 10px;width:max-content}
 .available::before{content:"";display:inline-block;width:6px;height:6px;margin-right:5px;border-radius:100%;background:#159657}
-.phone img{border:4px solid white;object-fit:cover;border-radius:50%;margin:auto}
+.phone img{border:4px solid var(--badge);object-fit:cover;border-radius:50%;margin:auto}
 .phone strong,.phone small{display:block}
 .phone strong{font-size:21px;letter-spacing:-.03em;margin-top:6px}
 .phone small{color:var(--muted)}
-dl{background:#ffffffd6;border-radius:18px;margin:20px 0 12px;padding:2px 14px;font-size:12px}
+dl{background:var(--panel);border-radius:18px;margin:20px 0 12px;padding:2px 14px;font-size:12px}
 dl div{display:flex;justify-content:space-between;padding:10px 0}
-dl div+div{border-top:1px solid #172b1a18}
+dl div+div{border-top:1px solid var(--line)}
 dt{color:var(--muted)}
 dd{font-weight:650}
-.example-price{display:block;font-size:12px;color:#145733;background:#e3f7eb;border-radius:24px;padding:12px 0;font-weight:650;border:1px solid #bddfc8}
-figcaption{margin-top:24px;font-size:13px;color:#49574d}
+.example-price{display:block;font-size:12px;color:var(--green);background:var(--price);border-radius:24px;padding:12px 0;font-weight:650;border:1px solid var(--price-border)}
+figcaption{margin-top:24px;font-size:13px;color:var(--muted)}
 .provider{border-block:1px solid var(--line);padding-block:84px}
 .provider .pill{margin-top:1.5em}
 .faq{width:min(100% - 2 * var(--gutter),765px);margin:115px auto}
@@ -112,7 +146,7 @@ figcaption{margin-top:24px;font-size:13px;color:#49574d}
 .question a:not(.inline){text-decoration:underline;text-underline-offset:3px;color:var(--green)}
 .faq>.inline{margin-top:26px}
 .end{text-align:center;background:var(--pale);padding:75px 16px 85px}
-.end>img{margin:0 auto 14px}
+.end picture{display:block;width:fit-content;margin:0 auto 14px}
 .end p{margin-top:14px}
 footer{justify-content:space-between;padding:42px 0;gap:24px;flex-wrap:wrap}
 footer .brand{font-size:23px}
